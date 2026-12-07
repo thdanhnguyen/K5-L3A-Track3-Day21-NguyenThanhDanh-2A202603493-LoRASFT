@@ -4,7 +4,7 @@ Hình thức: Cá nhân (Nguyễn Thành Danh) · Lớp: L3A · Repo: K5-L3A-Tra
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Thành Danh | 2A202603493 | Tự thực hiện toàn bộ bài cá nhân (đường tự do) | chưa (em sẽ cập nhật thành "có" sau khi nộp) |
+| 1 | Nguyễn Thành Danh | 2A202603493 | Tự thực hiện toàn bộ bài cá nhân (đường tự do) | có |
 
 # Cá nhân
 
