@@ -1,0 +1,19 @@
+{
+  "source": "truongpdd/vietnamese_poetry",
+  "seed": 21,
+  "total_poems_all_genres": 171188,
+  "total_lucbat_poems": 87609,
+  "lucbat_with_at_least_4_lines": 87278,
+  "passed_strict_prosody_filter": 31061,
+  "after_dedup": 27799,
+  "dropped_near_dev": 0,
+  "n_train": 1000,
+  "n_dev": 60,
+  "overlap": {
+    "items": 60,
+    "exact": 0,
+    "near": 0,
+    "same_group": 0,
+    "examples": []
+  }
+}

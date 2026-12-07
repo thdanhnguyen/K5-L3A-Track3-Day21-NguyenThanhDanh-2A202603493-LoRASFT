@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân (Nguyễn Thành Danh) · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenThanhDanh-2A202603493-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Nguyễn Thành Danh (trưởng nhóm) | 2A202603493 | Thực hiện toàn bộ bài cá nhân (đường tự do) | chưa (cập nhật thành "có" sau khi nộp) |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## NguyenThanhDanh-2A202603493
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4
+- Đã làm gì: Thiết kế bài toán đường tự do (sáng tác tiếp thơ lục bát từ `truongpdd/vietnamese_poetry`), viết bộ luật chấm thi luật lục bát (`free_lucbat/`) và unit test, thực hiện mask audit (CP1), fine-tune LoRA trên `Qwen/Qwen3-0.6B` (CP2), đánh giá công bằng base vs adapted kèm regression LogiX SQL (CP3), export và kiểm thử round-trip GGUF (CP4), và hoàn thiện báo cáo + Data Card.
+- Đóng góp: 100%

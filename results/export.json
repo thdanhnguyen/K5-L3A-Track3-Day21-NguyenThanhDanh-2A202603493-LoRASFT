@@ -1,0 +1,37 @@
+{
+ "files": [
+  {
+   "file": "adapted (HF, tr\u01b0\u1edbc export \u00b7 c\u00f9ng task)",
+   "size_mb": null,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  },
+  {
+   "file": "custom-f16.gguf",
+   "size_mb": 1198.2,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  },
+  {
+   "file": "custom-Q8_0.gguf",
+   "size_mb": 639.4,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  },
+  {
+   "file": "custom-Q4_K_M.gguf",
+   "size_mb": 396.7,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  }
+ ],
+ "template_in_gguf": true,
+ "same_task_ids": true,
+ "template_kwargs_sent": true,
+ "track": "free",
+ "bench": "free_lucbat/bench_lucbat.py"
+}

@@ -1,0 +1,33 @@
+{
+ "track": "free",
+ "data": "data/custom/train.jsonl",
+ "split": null,
+ "mask": "last",
+ "examples": 1000,
+ "rows": 1000,
+ "tokens": {
+  "n": 1000,
+  "p50": 298,
+  "p95": 304,
+  "max": 311
+ },
+ "supervised_share": 0.0741,
+ "skipped": 0,
+ "bench": {
+  "spec": "free_lucbat/bench_lucbat.py",
+  "items": 60,
+  "scorers": [
+   "python score()"
+  ],
+  "episode": false
+ },
+ "overlap": {
+  "items": 60,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ },
+ "row_shown": "lb-train-0000",
+ "supervised_text": "nắng vàng rực rỡ gieo vần\nvai em trong nắng hóa thân hoa đào<|im_end|>"
+}

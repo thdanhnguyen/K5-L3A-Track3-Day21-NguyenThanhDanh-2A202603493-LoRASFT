@@ -1,0 +1,897 @@
+{
+ "contract": "custom",
+ "bench": "free_lucbat/bench_lucbat.py",
+ "mode": "zero",
+ "model": "custom-Q4_K_M.gguf",
+ "backend": "server",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 30,
+ "task_ids": [
+  "lb-dev-0000",
+  "lb-dev-0001",
+  "lb-dev-0002",
+  "lb-dev-0003",
+  "lb-dev-0004",
+  "lb-dev-0005",
+  "lb-dev-0006",
+  "lb-dev-0007",
+  "lb-dev-0008",
+  "lb-dev-0009",
+  "lb-dev-0010",
+  "lb-dev-0011",
+  "lb-dev-0012",
+  "lb-dev-0013",
+  "lb-dev-0014",
+  "lb-dev-0015",
+  "lb-dev-0016",
+  "lb-dev-0017",
+  "lb-dev-0018",
+  "lb-dev-0019",
+  "lb-dev-0020",
+  "lb-dev-0021",
+  "lb-dev-0022",
+  "lb-dev-0023",
+  "lb-dev-0024",
+  "lb-dev-0025",
+  "lb-dev-0026",
+  "lb-dev-0027",
+  "lb-dev-0028",
+  "lb-dev-0029"
+ ],
+ "pass1": 0.0,
+ "pass_k": 0.0,
+ "mean_score": 0.1306,
+ "format": null,
+ "prompt_tokens_per_call": 274,
+ "tokens_per_solved": null,
+ "wall_s": 195.7,
+ "per_task": {
+  "lb-dev-0000": 0,
+  "lb-dev-0001": 0,
+  "lb-dev-0002": 0,
+  "lb-dev-0003": 0,
+  "lb-dev-0004": 0,
+  "lb-dev-0005": 0,
+  "lb-dev-0006": 0,
+  "lb-dev-0007": 0,
+  "lb-dev-0008": 0,
+  "lb-dev-0009": 0,
+  "lb-dev-0010": 0,
+  "lb-dev-0011": 0,
+  "lb-dev-0012": 0,
+  "lb-dev-0013": 0,
+  "lb-dev-0014": 0,
+  "lb-dev-0015": 0,
+  "lb-dev-0016": 0,
+  "lb-dev-0017": 0,
+  "lb-dev-0018": 0,
+  "lb-dev-0019": 0,
+  "lb-dev-0020": 0,
+  "lb-dev-0021": 0,
+  "lb-dev-0022": 0,
+  "lb-dev-0023": 0,
+  "lb-dev-0024": 0,
+  "lb-dev-0025": 0,
+  "lb-dev-0026": 0,
+  "lb-dev-0027": 0,
+  "lb-dev-0028": 0,
+  "lb-dev-0029": 0
+ },
+ "n_shots": 0,
+ "trials": [
+  {
+   "task_id": "lb-dev-0000",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 21,
+   "answer": "một đời vần thơ ngẩn ngơ\nđã đến rồi không còn những ngày thơ"
+  },
+  {
+   "task_id": "lb-dev-0000",
+   "trial": 1,
+   "score": 0.5,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 19,
+   "answer": "người ta còn nhớ ta xa\ncũng còn nhớ ta xa đồng tháp long"
+  },
+  {
+   "task_id": "lb-dev-0000",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 23,
+   "answer": "đến mộng thầm ước xa\nbầu trời như mưa ướt nát lòng người"
+  },
+  {
+   "task_id": "lb-dev-0001",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 18,
+   "answer": "tôi là người được yêu thương\ntôi là người được yêu thương người xưa"
+  },
+  {
+   "task_id": "lb-dev-0001",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "nhớ lời xưa mộng mơ yêu\nthương thương lòng em trọn vẹn bao tình"
+  },
+  {
+   "task_id": "lb-dev-0001",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "chị em thưa lòng mình chắp\ntình yêu quê hương tình người yêu thương"
+  },
+  {
+   "task_id": "lb-dev-0002",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 19,
+   "answer": "giờ đây tôi vẫn còn ở\nnơi đâu mà không còn quan tâm đâu"
+  },
+  {
+   "task_id": "lb-dev-0002",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 23,
+   "answer": "nếu nỡ không quay lưng\nvô tình như ngọc bá chi chay chong"
+  },
+  {
+   "task_id": "lb-dev-0002",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 20,
+   "answer": "đồng thời chẳng có người dám\ntrên người có lẽ không có người chung"
+  },
+  {
+   "task_id": "lb-dev-0003",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 20,
+   "answer": "tình yêu không phải như mong\nđể ta có thể thay đổi một tình yêu"
+  },
+  {
+   "task_id": "lb-dev-0003",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 18,
+   "answer": "tình yêu chẳng phải là ai\nđể cho một người ai cũng có điều"
+  },
+  {
+   "task_id": "lb-dev-0003",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 20,
+   "answer": "đời ta không có một thân\nđường xa chẳng ai dám ngóng ai qua"
+  },
+  {
+   "task_id": "lb-dev-0004",
+   "trial": 0,
+   "score": 0.5,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 18,
+   "answer": "đôi ai chẳng có một người\ngiờ đây đời đã đã rồi ai xưa"
+  },
+  {
+   "task_id": "lb-dev-0004",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "thời gian như dòng chảy\nthời gian như dòng sông chảy dài vút"
+  },
+  {
+   "task_id": "lb-dev-0004",
+   "trial": 2,
+   "score": 0.5,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 18,
+   "answer": "trong đời người xưa ai ai\ntình yêu người xưa ai ai ai ai"
+  },
+  {
+   "task_id": "lb-dev-0005",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 21,
+   "answer": "vui buồn cũng như một đời\nthuê mãi ai quan hệ ai chung thân"
+  },
+  {
+   "task_id": "lb-dev-0005",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 19,
+   "answer": "nếu xưa là nỗi buồn\nđã là nỗi nhớ nỗi thương rồi"
+  },
+  {
+   "task_id": "lb-dev-0005",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 20,
+   "answer": "người xưa ta đã vắng mặt\nvô tình tình xưa đã qua rồi thưa"
+  },
+  {
+   "task_id": "lb-dev-0006",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 21,
+   "answer": "ai gieo sợi nhớ sợi thương\nđể rồi mỗi đứa một đường cách xa"
+  },
+  {
+   "task_id": "lb-dev-0006",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 22,
+   "answer": "vẫn là ai ai gieo sợi\ntình yêu thương nhau như một đường dài"
+  },
+  {
+   "task_id": "lb-dev-0006",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "chỉ là một ai mà vẫn nhớ\ngiờ đây ta đã thấy ai là ai người"
+  },
+  {
+   "task_id": "lb-dev-0007",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 20,
+   "answer": "ta ôm nỗi nhớ mùa đông\nôm mùi rơm cháy trên đồng ngày xưa"
+  },
+  {
+   "task_id": "lb-dev-0007",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 21,
+   "answer": "màu tím của mùa thu\nđôi em nhớ mùa lúa trôi như dòng"
+  },
+  {
+   "task_id": "lb-dev-0007",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 26,
+   "answer": "đêm nay mưa sương mùa xuân\nthuổi màng màng tơ tơ bơi xa xa"
+  },
+  {
+   "task_id": "lb-dev-0008",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 11,
+   "answer": "chúc anh em em em em em em"
+  },
+  {
+   "task_id": "lb-dev-0008",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 21,
+   "answer": "ngày mai em bước vu quy\ntặng anh tuổi mộng xuân thì hôm nay"
+  },
+  {
+   "task_id": "lb-dev-0008",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 22,
+   "answer": "đợi em đi qua trời xa\nđợi em qua đường mộng mị bến cát"
+  },
+  {
+   "task_id": "lb-dev-0009",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "nhớ nghe nghe nghe nghe nghe\nvì có ai nói rằng ai đã chết"
+  },
+  {
+   "task_id": "lb-dev-0009",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 21,
+   "answer": "vì lòng tràn ngát yêu thương\nđành nên chìm mình vào thế giới này"
+  },
+  {
+   "task_id": "lb-dev-0009",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 21,
+   "answer": "nghĩa ta là thế nào\nvô tình thì vẫn ngỡ ngàng như xưa"
+  },
+  {
+   "task_id": "lb-dev-0010",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 19,
+   "answer": "em nhìn đăm đắm xa vời\ntìm trong khoảng nhớ một thời đã qua"
+  },
+  {
+   "task_id": "lb-dev-0010",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 19,
+   "answer": "thương nhớ ngày xưa nơi đây\nnhớ anh đi xa không có lời gì"
+  },
+  {
+   "task_id": "lb-dev-0010",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 18,
+   "answer": "như một người đi xa tìm\nmột đường đời mà em đã đi rồi"
+  },
+  {
+   "task_id": "lb-dev-0011",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 24,
+   "answer": "tình yêu như mây xanh xanh\nvới ai xinh xinh như ai ngây thơ"
+  },
+  {
+   "task_id": "lb-dev-0011",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 30,
+   "answer": "vườn bông rụng rụng hương hoa\nvườn rồng xanh xanh thẳm bạc ngàn"
+  },
+  {
+   "task_id": "lb-dev-0011",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 29,
+   "answer": "bầu trời trăng trăng ngắm ngắm ngát\nnơi đây có hoa hoa xanh xanh xanh"
+  },
+  {
+   "task_id": "lb-dev-0012",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 22,
+   "answer": "nên ai thì không có cày\nnếu ai thì không có cày bừa sao"
+  },
+  {
+   "task_id": "lb-dev-0012",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 23,
+   "answer": "nhà em là trung tâm trung tâm\nchơi trong vùng đất bến sông ngòi"
+  },
+  {
+   "task_id": "lb-dev-0012",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 23,
+   "answer": "nhà em ơi ơi ơi\ntrâu thì không có cày bừa sao đây"
+  },
+  {
+   "task_id": "lb-dev-0013",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 23,
+   "answer": "chị trai đã bận lòng bận\ntrở về nhà thì thấy em gái còn vui"
+  },
+  {
+   "task_id": "lb-dev-0013",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 22,
+   "answer": "ai đi theo tôi đi\nbầu trời mỏng mảnh mây ngơ ngẩn"
+  },
+  {
+   "task_id": "lb-dev-0013",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 19,
+   "answer": "từ ngày mẹ nó đi xa\ngái đi xây dựng cửa nhà vắng thêm"
+  },
+  {
+   "task_id": "lb-dev-0014",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 22,
+   "answer": "tình yêu như dòng sông\nđời ta trôi theo thời gian không bao giờ"
+  },
+  {
+   "task_id": "lb-dev-0014",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 19,
+   "answer": "thương yêu tràn ngập trời\nthương yêu tràn ngập biển trời"
+  },
+  {
+   "task_id": "lb-dev-0014",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 23,
+   "answer": "tình yêu mộng mơ bờ biển\ntình yêu người xưa đầy ắp nồng nồng"
+  },
+  {
+   "task_id": "lb-dev-0015",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 22,
+   "answer": "tình yêu có bao nhiêu chín\ntình yêu có bao nhiêu chín không có"
+  },
+  {
+   "task_id": "lb-dev-0015",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 18,
+   "answer": "bà tôi vẫn không thưa\nmột khi còn có ai bảo là ta"
+  },
+  {
+   "task_id": "lb-dev-0015",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "tình yêu là điều mà người ta\nđem đi xa cả đời vẫn nhớ nhau"
+  },
+  {
+   "task_id": "lb-dev-0016",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "bến trao tình thương không lời\ntrải qua bao ngày qua đi không lời"
+  },
+  {
+   "task_id": "lb-dev-0016",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 24,
+   "answer": "màu nước tràn trề vơi nỗi\ntình quê bàng hoàng nhớ người xa về"
+  },
+  {
+   "task_id": "lb-dev-0016",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 19,
+   "answer": "tình tình nhớ thương người khác\nthương thương lòng người yêu nỗi nhớ thương"
+  },
+  {
+   "task_id": "lb-dev-0017",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "người đi xa xa xa xa\nchơi ngắm ngắm ngắm ngắm ngắm ngắm"
+  },
+  {
+   "task_id": "lb-dev-0017",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "bến hoa nở vui vầy\nsáng sớm chiều dài cả nhà ngẩn ngơ"
+  },
+  {
+   "task_id": "lb-dev-0017",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 29,
+   "answer": "nửa chiều bến bơi ngẩn ngơ\nsự ngơ ngẩn ngẩn ngơ mộng mị mây"
+  },
+  {
+   "task_id": "lb-dev-0018",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 16,
+   "answer": "mùi hương ấy đã về\nthương em rồi em thương mình"
+  },
+  {
+   "task_id": "lb-dev-0018",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 25,
+   "answer": "nó là nụ cười lục bát\ntình yêu nồng thắm nồng nót đời đời"
+  },
+  {
+   "task_id": "lb-dev-0018",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 21,
+   "answer": "nước biển có bao nhiêu ngã\nnơi đây có bao nhiêu em mình thương"
+  },
+  {
+   "task_id": "lb-dev-0019",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 18,
+   "answer": "một ngày mưa đọng xuống\nthương ơi em mình ai mình ai"
+  },
+  {
+   "task_id": "lb-dev-0019",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 21,
+   "answer": "nửa đời bỗng rồi lỡ bỏ\nvới ai mà còn thấy mình là người"
+  },
+  {
+   "task_id": "lb-dev-0019",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 275,
+   "completion_tokens": 22,
+   "answer": "như người ta ngắm xem\nnhư người ta thầm chìm vào nỗi buồn"
+  },
+  {
+   "task_id": "lb-dev-0020",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 22,
+   "answer": "em ai biết ai nghe ngóng\nbài thơ anh viết cho em nghe ngóng"
+  },
+  {
+   "task_id": "lb-dev-0020",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 23,
+   "answer": "em viết anh em mình đã chung\nbài thơ em viết anh em mình đã chung"
+  },
+  {
+   "task_id": "lb-dev-0020",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 21,
+   "answer": "chưa bao giờ em đã biết\nnếu em đã thấy anh ta đi xa xa"
+  },
+  {
+   "task_id": "lb-dev-0021",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 17,
+   "answer": "đêm đêm ai mà không đi\nthương tình nhớ người mà không đi"
+  },
+  {
+   "task_id": "lb-dev-0021",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 21,
+   "answer": "thương ta nhường nhau thương\nthương ta nhường nhau thương nhau thương"
+  },
+  {
+   "task_id": "lb-dev-0021",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 21,
+   "answer": "đời mình nhau qua ngày\nđã về đâu xa xa người ta không bao giờ"
+  },
+  {
+   "task_id": "lb-dev-0022",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 22,
+   "answer": "bến cát ngọc tuyền gió chiều\nđể rồi lại trở về nhà mình anh"
+  },
+  {
+   "task_id": "lb-dev-0022",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 19,
+   "answer": "nhìn người con gái đi xa\nnhìn người con gái đi lại quen rồi"
+  },
+  {
+   "task_id": "lb-dev-0022",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 21,
+   "answer": "vắng ai qua lại thắm khoe\nngười đi qua thổi vào lòng người nhớ"
+  },
+  {
+   "task_id": "lb-dev-0023",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 20,
+   "answer": "nhớ ai yêu thương thương\nchị em nở nôn nghe nồng tình"
+  },
+  {
+   "task_id": "lb-dev-0023",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 20,
+   "answer": "tình yêu thắm thối trong lòng\nchăm sóc người ấy như lời yêu thương"
+  },
+  {
+   "task_id": "lb-dev-0023",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 273,
+   "completion_tokens": 23,
+   "answer": "cái thời gian xa mờ\nnhư mây mờ vần lượn trong lòng"
+  },
+  {
+   "task_id": "lb-dev-0024",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 278,
+   "completion_tokens": 26,
+   "answer": "giờ em ấp úng nhận tình anh yêu\ngiờ em ấp úng nhận tình anh yêu"
+  },
+  {
+   "task_id": "lb-dev-0024",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 278,
+   "completion_tokens": 26,
+   "answer": "sợi dây bông hoa rực rỡ\nchắp tay đón anh về nhà quen thân"
+  },
+  {
+   "task_id": "lb-dev-0024",
+   "trial": 2,
+   "score": 0.5,
+   "ok": false,
+   "prompt_tokens": 278,
+   "completion_tokens": 27,
+   "answer": "nụ nồng rực rực nụ yêu\nnhớ anh nồng nót nụ tình anh em"
+  },
+  {
+   "task_id": "lb-dev-0025",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 17,
+   "answer": "mặt trời chiều chiều mai\nvì ai yêu thương người khác yêu thương"
+  },
+  {
+   "task_id": "lb-dev-0025",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 21,
+   "answer": "chơi xa quê nhớ mãi thương\nđến đây rồi đã chia lụa tình người"
+  },
+  {
+   "task_id": "lb-dev-0025",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 20,
+   "answer": "đừng để anh đi về đây\nđừng để anh đi về nơi xaไกล"
+  },
+  {
+   "task_id": "lb-dev-0026",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 277,
+   "completion_tokens": 26,
+   "answer": "như mộng bến đục tuyền\nnhư nồng tơ lúa mài vần vặt"
+  },
+  {
+   "task_id": "lb-dev-0026",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 277,
+   "completion_tokens": 25,
+   "answer": "tình quê mải vơi bờ biển\nbầu trời chìm trong bờ cát trắng trơn"
+  },
+  {
+   "task_id": "lb-dev-0026",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 277,
+   "completion_tokens": 25,
+   "answer": "bên nhà thề thầm mộng\nmây gió bao giờ thổi thổi thúng thúng"
+  },
+  {
+   "task_id": "lb-dev-0027",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 17,
+   "answer": "nếu đi đâu cũng khó\ntình yêu không thể giữ mãi như xưa"
+  },
+  {
+   "task_id": "lb-dev-0027",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 18,
+   "answer": "đông gió lạnh lắm ai ơi\nthương người mà ai thương người xưa"
+  },
+  {
+   "task_id": "lb-dev-0027",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 272,
+   "completion_tokens": 26,
+   "answer": "mùa đông lạnh lắm ai ơi\ncái áo dài nhanh nhanh nhanh thắt"
+  },
+  {
+   "task_id": "lb-dev-0028",
+   "trial": 0,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 18,
+   "answer": "một đời đi đi đi đi\nthương người không thương con người đi về"
+  },
+  {
+   "task_id": "lb-dev-0028",
+   "trial": 1,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 22,
+   "answer": "chẳng còn bò bò bò bò\ncô con đi tìm về nơi nơi đâu"
+  },
+  {
+   "task_id": "lb-dev-0028",
+   "trial": 2,
+   "score": 0.25,
+   "ok": false,
+   "prompt_tokens": 276,
+   "completion_tokens": 20,
+   "answer": "từ đó con người mới đi\ntrên núi cao xuống dòng sông vơi xa"
+  },
+  {
+   "task_id": "lb-dev-0029",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 22,
+   "answer": "đồng sinh như bến hoa\nthời gian chẳng lối nào đi được bến"
+  },
+  {
+   "task_id": "lb-dev-0029",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "vô tình như ai vờn người\ntỏa hoài trong sầu mộng người ta"
+  },
+  {
+   "task_id": "lb-dev-0029",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 274,
+   "completion_tokens": 23,
+   "answer": "thành khê chớ bao giờ\ntình phi say nghe gió thổi khơi thơ"
+  }
+ ],
+ "name": "custom-Q4_K_M.gguf",
+ "size_mb": 396.7
+}
