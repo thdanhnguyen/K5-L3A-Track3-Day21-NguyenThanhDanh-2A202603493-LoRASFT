@@ -1,8 +1,8 @@
 # LAB 21 · Báo cáo (1 trang)
 
-Nhóm: Nguyễn Thành Danh (2A202603493) · Máy: Colab Tesla T4 (15 GB VRAM) · Adapter: live do nhóm train (`adapters/lucbat-lora`)
-Đường: tự do (dữ liệu và benchmark của nhóm: sáng tác tiếp thơ lục bát từ `truongpdd/vietnamese_poetry`) · Model: `Qwen/Qwen3-0.6B`
-Repo: `K5-L3A-Track3-Day21-NguyenThanhDanh-2A202603493-LoRASFT` · Thành viên và đóng góp: xem `TEAM.md`
+Sinh viên: Nguyễn Thành Danh (2A202603493) · Máy: Colab Tesla T4 (15 GB VRAM) · Adapter: live do em tự train (`adapters/lucbat-lora`)
+Đường: tự do (dữ liệu và benchmark do em xây dựng: sáng tác tiếp thơ lục bát từ `truongpdd/vietnamese_poetry`) · Model: `Qwen/Qwen3-0.6B`
+Repo: `K5-L3A-Track3-Day21-NguyenThanhDanh-2A202603493-LoRASFT` · Thông tin cá nhân: xem `TEAM.md`
 Link adapter / GGUF: https://drive.google.com/drive/folders/1DCT0-Qf0t9fIfWuVZ1LfCdU8c0lrVduj?usp=sharing · Công cụ AI đã dùng: Google Antigravity
 
 ## 1 · Mask audit
@@ -32,5 +32,5 @@ Kết luận: Theo ngưỡng PASS chặt (`score = 1.0`, phải thỏa đồng t
 
 Chat template (`4,168` ký tự) được nhúng đầy đủ trong GGUF và số `prompt_tokens_per_call` khớp chính xác `274` ở cả HF lẫn 3 bản GGUF qua `llama-server --jinja`. Quantize xuống `Q4_K_M` (nhỏ hơn ~3×) không làm mất điểm so với trước export (`pass^k` đều `0.00`, `mean_score` và `format_6_8` giữ ổn định trong biên độ nhiễu sampling).
 
-## 5 · Điều chúng tôi chưa chắc
-Phép đo mới chạy trên 60 item dev (30 item cho bước export), `k = 3`, một cấu hình LoRA cố định (`1` epoch, `1,000` mẫu, `seed = 21`); chưa thử tăng số mẫu/epoch hoặc hạ learning rate / trộn dữ liệu tổng quát để giảm quên SQL. Ngoài ra, bộ chấm thi luật chỉ đo hình thức chặt (vần chính, bằng–trắc chuẩn) nên vừa loại vần thông hợp lệ trong thơ Việt, vừa không đo được ngữ nghĩa hay độ hay nghệ thuật của câu thơ.
+## 5 · Điều em chưa chắc
+Phép đo mới được em chạy trên 60 item dev (30 item cho bước export), `k = 3`, với một cấu hình LoRA cố định (`1` epoch, `1,000` mẫu, `seed = 21`); em chưa thử tăng số mẫu/epoch, hạ learning rate hay trộn dữ liệu tổng quát để giảm quên SQL. Ngoài ra, bộ chấm thi luật chỉ đo hình thức chặt (vần chính, bằng–trắc chuẩn) nên vừa loại vần thông hợp lệ trong thơ Việt, vừa không đo được ngữ nghĩa hay độ hay nghệ thuật của câu thơ.
